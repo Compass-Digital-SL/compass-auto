@@ -1296,3 +1296,14 @@ body.lb-open { overflow: hidden; }
 .a-monthly { font-size: clamp(24px, 3vw, 34px); line-height: 1.2; color: #FF4D3D; }
 .a-sub { font-size: 18px; line-height: 28px; }
 .t-auto .slide blockquote { text-transform: none; }
+
+/* Prepared message: the visitor sends it by WhatsApp or email */
+.form-success > div { flex: 1; min-width: 0; }
+.send-actions { display: grid; gap: 8px; margin-top: 16px; }
+.send-actions i { color: inherit; font-size: 20px; }
+/* Privacy and terms page */
+.legal-top { padding-block: 16px; border-bottom: 1px solid var(--border); }
+.legal-top .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.legal { max-width: 744px; display: grid; gap: 16px; }
+.legal h2 { margin-top: 24px; scroll-margin-top: 24px; }
+.legal p a { text-decoration: underline; }
